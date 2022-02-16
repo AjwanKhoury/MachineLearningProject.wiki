@@ -1,4 +1,4 @@
-Welcome to the MachineLearningProject wiki! \n
+Welcome to the MachineLearningProject wiki! /n
 **Feature Engineering**
 in order to understand better the data i will add new features
 totalSpend: total amount spend in each transaction (quantity*piece price)
