@@ -1,13 +1,13 @@
 Welcome to the MachineLearningProject wiki!
-##Feature Engineering
+**Feature Engineering**
 in order to understand better the data i will add new features
 totalSpend: total amount spend in each transaction (quantity*piece price)
 totalTransaction: the total amount of transaction by customer
 diff: the time between purchase
 adding new feature are very important for segmentation if my goal is to target better my customers
 
-> PREPARATION
-> > some preparations needed in order to create correct and accurate features
+# PREPARATION
+some preparations needed in order to create correct and accurate features
 > > > change dtype for feature (dateTime)
 > > > reorder the feature by the date and customer so when we apply the diff() we get the result in correct order
 > > > we will compute the max date so we get the last purchase date
